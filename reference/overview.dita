@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="api-overview">
+  <title>REST API overview</title>
+  <conbody>
+    <p>The gateway exposes a local REST API at <codeph>http://&lt;gateway-ip&gt;:8080/api/v1</codeph>.</p>
+    <p>All responses are JSON. Authenticate with the token shown in the app under <uicontrol>Settings &gt; API</uicontrol>.</p>
+  </conbody>
+</concept>
